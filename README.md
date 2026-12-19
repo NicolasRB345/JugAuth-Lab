@@ -1,4 +1,4 @@
-# JugAuth System 🧩
+# JugAuth System Vulnerable Pentesting Lab🧩
 
 > ⚠️ **Intentionally vulnerable lab.** JugAuth was built for web pentest training, with security flaws inserted on purpose. Do not reuse this code in production, do not host it on a public server without isolation, and only test it against instances you own or are authorized to attack.
 
