@@ -114,6 +114,4 @@ The security lesson behind the challenge is twofold:
 
 With the login check using `==` instead of `password_verify()`, the general tactic is to find a pair of values that PHP evaluates as numerically equal, even though they are literally different, and submit that value in place of the real password. Depending on exactly what the stored hash is and how the comparison is built in `AuthController`, this could mean:
 - submitting a value that also results in "0e" + digits, making it `0 == 0`;
-- or, if the comparison is `0 == "non_numeric_string"`, simply submitting `0`, since PHP converts the non-numeric string to `0` before comparing.
-
-I recommend reviewing your project's `AuthController::login()` to confirm exactly which comparison is being made (`password == hash`, `hash == password`, against which column), since that changes which specific payload works. If you'd like, send me that file and I'll refine this section with the exact step-by-step, including a sample `POST /login` request that completes the bypass.
+- or, if the comparison is `0 == "non_numeric_string"`, simply submitting `0`, since PHP converts the non-numeric string to `0` before comparing
